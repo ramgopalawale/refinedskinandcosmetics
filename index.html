@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Refined Skin and Cosmetics</title>
+<meta name="description" content="Skincare and cosmetics for healthy, confident skin.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --plum: #3b2433;
+    --rose: #a8475c;
+    --petal: #f3e4e6;
+    --sage: #7c8f7a;
+    --paper: #fffdfd;
+    --serif: "Cormorant Garamond", Georgia, serif;
+    --sans: "Jost", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: var(--sans);
+    color: var(--plum);
+    background: var(--paper);
+    line-height: 1.65;
+    font-size: 1.0625rem;
+  }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--rose); outline-offset: 3px; }
+  .wrap { max-width: 68rem; margin: 0 auto; padding: 0 1.5rem; }
+
+  /* Header */
+  header { padding: 1.25rem 0; }
+  header .wrap { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+  .logo { font-family: var(--serif); font-size: 1.6rem; font-weight: 600; text-decoration: none; }
+  nav { display: flex; gap: 1.75rem; }
+  nav a { text-decoration: none; font-weight: 500; }
+  nav a:hover { color: var(--rose); }
+
+  /* Hero */
+  .hero { background: var(--petal); padding: 5rem 0 6rem; overflow: hidden; }
+  .hero .wrap { display: grid; grid-template-columns: 1.2fr 1fr; gap: 3rem; align-items: center; }
+  .hero h1 {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: clamp(2.8rem, 7vw, 5.2rem);
+    line-height: 1.02;
+    letter-spacing: -0.01em;
+  }
+  .hero p { margin: 1.5rem 0 2rem; max-width: 30rem; }
+  .btn {
+    display: inline-block;
+    background: var(--plum);
+    color: var(--paper);
+    padding: 0.85rem 1.8rem;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .btn:hover { background: var(--rose); }
+  .btn.ghost { background: transparent; color: var(--plum); border: 1.5px solid var(--plum); margin-left: 0.75rem; }
+  .btn.ghost:hover { background: var(--plum); color: var(--paper); }
+
+  /* A drop of serum: pure CSS shapes, no image needed */
+  .drop { position: relative; height: 22rem; }
+  .drop span { position: absolute; border-radius: 50%; }
+  .drop .a { width: 15rem; height: 15rem; background: var(--rose); right: 3rem; top: 1rem; border-radius: 50% 50% 50% 4% / 60% 60% 40% 40%; transform: rotate(-45deg); }
+  .drop .b { width: 7rem; height: 7rem; background: var(--sage); left: 1rem; bottom: 1rem; }
+  .drop .c { width: 3.5rem; height: 3.5rem; background: var(--plum); right: 1rem; bottom: 3rem; }
+
+  /* Sections */
+  section { padding: 5rem 0; }
+  h2 { font-family: var(--serif); font-weight: 500; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.1; margin-bottom: 0.75rem; }
+  .lead { max-width: 36rem; margin-bottom: 3rem; }
+
+  .offers { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 2.5rem; }
+  .offers h3 { font-family: var(--serif); font-size: 1.6rem; font-weight: 600; border-top: 2px solid var(--rose); padding-top: 1rem; margin-bottom: 0.5rem; }
+
+  .about { background: var(--plum); color: var(--paper); }
+  .about .wrap { max-width: 46rem; }
+  .about p + p { margin-top: 1rem; }
+
+  .contact address { font-style: normal; display: grid; gap: 0.35rem; margin-bottom: 1.75rem; }
+  .contact a.link { color: var(--rose); font-weight: 500; }
+
+  footer { background: var(--petal); padding: 1.5rem 0; font-size: 0.9rem; }
+
+  @media (max-width: 720px) {
+    .hero .wrap { grid-template-columns: 1fr; }
+    .drop { height: 14rem; }
+    .drop .a { width: 10rem; height: 10rem; right: 20%; }
+    .btn.ghost { margin: 0.75rem 0 0; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top">Refined Skin &amp; Cosmetics</a>
+    <nav aria-label="Main">
+      <a href="#offer">What we offer</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Skin that feels like yours, only better.</h1>
+        <p>Simple skincare and cosmetics chosen to suit your skin type, your routine and your budget.</p>
+        <a class="btn" href="#contact">Book a consultation</a>
+        <a class="btn ghost" href="#offer">See what we offer</a>
+      </div>
+      <div class="drop" aria-hidden="true"><span class="a"></span><span class="b"></span><span class="c"></span></div>
+    </div>
+  </div>
+
+  <section id="offer">
+    <div class="wrap">
+      <h2>What we offer</h2>
+      <p class="lead">Replace these three with your own products and services.</p>
+      <div class="offers">
+        <div>
+          <h3>Skincare</h3>
+          <p>Cleansers, serums and moisturisers for dry, oily, sensitive and combination skin.</p>
+        </div>
+        <div>
+          <h3>Cosmetics</h3>
+          <p>Everyday makeup in shades that work with your natural tone.</p>
+        </div>
+        <div>
+          <h3>Consultations</h3>
+          <p>A one-on-one chat to build a routine that fits your skin and your day.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="wrap">
+      <h2>About us</h2>
+      <p>Tell your story here: who you are, why you started Refined Skin and Cosmetics, and what makes your approach different.</p>
+      <p>Two or three short paragraphs are plenty. Customers want to know who they are buying from.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Get in touch</h2>
+      <p class="lead">Ask a question or book a time to talk about your skin.</p>
+      <address>
+        <span>Email: <a class="link" href="mailto:hello@yourdomain.com">hello@yourdomain.com</a></span>
+        <span>Phone: 000 000 000</span>
+        <span>Address: Your street, Your suburb</span>
+      </address>
+      <a class="btn" href="mailto:hello@yourdomain.com">Send an email</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">&copy; 2026 Refined Skin and Cosmetics. All rights reserved.</div>
+</footer>
+
+</body>
+</html>
